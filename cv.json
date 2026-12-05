@@ -1,0 +1,236 @@
+{
+    "name": "Damian Skórka",
+    "role": "Software Engineer | C++",
+    "levels": {
+        "1": "Fundamentals",
+        "2": "Routine tasks",
+        "3": "Independent work"
+    },
+    "records": {
+        "profile": {
+            "short": "PROFILE",
+            "title": "Professional Profile",
+            "intro": "Damian Skórka | Software Engineer — C++",
+            "records": [
+                {
+                    "title": "ABOUT ME",
+                    "body": "C++ Software Engineer with over two years of professional experience in telecommunications and Qt-based application development. Currently working on Layer 1 baseband software for 4G/LTE and 5G systems, with previous experience in Layer 2 traffic control and medical software."
+                },
+                {
+                    "title": "PROFESSIONAL INTERESTS",
+                    "body": "Interested in developing reliable, performance-oriented software and expanding expertise in modern C++ and telecommunications systems."
+                }
+            ]
+        },
+        "experience": {
+            "short": "EXPERIENCE",
+            "title": "Professional Experience",
+            "intro": "Employment history / 2024–present",
+            "records": [
+                {
+                    "title": "KNOWIT POLAND SP. Z O.O.",
+                    "body": "Junior Software Engineer | May 2025 – Present"
+                },
+                {
+                    "title": "Ericsson – Baseband (L1) | June 2026 – Present",
+                    "bullets": [
+                        "Develop and maintain C++ software components within telecommunications baseband systems.",
+                        "Implement development tasks based on technical specifications and project requirements.",
+                        "Investigate software defects, analyze code behavior, and support troubleshooting activities.",
+                        "Develop and maintain unit tests to support software correctness and reliability.",
+                        "Participate in code reviews and technical discussions with the engineering team.",
+                        "Support software integration and verification activities."
+                    ]
+                },
+                {
+                    "title": "Ericsson – Traffic Control (L2) | May 2025 – May 2026",
+                    "bullets": [
+                        "Developed and maintained C++ components supporting traffic control functionality in telecommunications systems.",
+                        "Implemented software changes according to defined technical requirements.",
+                        "Created and maintained unit tests using Google Test and Google Mock.",
+                        "Diagnosed and resolved defects identified during development, testing, and verification.",
+                        "Collaborated with team members on software integration, code reviews, and issue resolution.",
+                        "Worked with Git, Gerrit, and Jira."
+                    ]
+                },
+                {
+                    "title": "SCYTHE STUDIO | August 2024 – April 2025",
+                    "body": "Junior Full-Stack Developer",
+                    "bullets": [
+                        "Developed user interfaces for medical software applications using Qt Quick and QML.",
+                        "Integrated QML components with C++ backend logic and application functionality.",
+                        "Debugged and optimized existing application components to improve stability and performance.",
+                        "Participated in code reviews and maintained consistency with established project standards.",
+                        "Collaborated with other developers on the implementation and integration of application features."
+                    ]
+                }
+            ]
+        },
+        "skills": {
+            "short": "SKILLS",
+            "title": "Technical Capabilities",
+            "intro": "Three-level competency scale",
+            "records": [
+                {
+                    "title": "Programming languages",
+                    "skills": [
+                        [
+                            "C++17",
+                            3
+                        ],
+                        [
+                            "Python",
+                            1
+                        ],
+                        [
+                            "QML",
+                            3
+                        ]
+                    ]
+                },
+                {
+                    "title": "Frameworks",
+                    "skills": [
+                        [
+                            "Qt Quick",
+                            2
+                        ]
+                    ]
+                },
+                {
+                    "title": "Testing & debugging",
+                    "skills": [
+                        [
+                            "Google Test",
+                            2
+                        ],
+                        [
+                            "GDB",
+                            1
+                        ]
+                    ]
+                },
+                {
+                    "title": "Build & version control",
+                    "skills": [
+                        [
+                            "CMake",
+                            2
+                        ],
+                        [
+                            "Git",
+                            3
+                        ],
+                        [
+                            "Gerrit",
+                            3
+                        ]
+                    ]
+                },
+                {
+                    "title": "Operating systems",
+                    "skills": [
+                        [
+                            "Linux",
+                            2
+                        ],
+                        [
+                            "Windows",
+                            3
+                        ]
+                    ]
+                },
+                {
+                    "title": "Project workflow",
+                    "skills": [
+                        [
+                            "Jira",
+                            3
+                        ],
+                        [
+                            "Scrum",
+                            2
+                        ]
+                    ]
+                }
+            ]
+        },
+        "projects": {
+            "short": "TEAM OPS",
+            "title": "Team Operations",
+            "intro": "Additional team responsibilities at Knowit Poland",
+            "records": [
+                {
+                    "title": "SCRUM MASTER",
+                    "body": "Supported Scrum activities and team coordination, facilitating communication and collaboration in Agile development."
+                },
+                {
+                    "title": "SUPER BUDDY",
+                    "body": "Supported onboarding and integration of new team members, introducing team processes, tools, and development workflows."
+                },
+                {
+                    "title": "SOFT SKILLS",
+                    "bullets": [
+                        "Team collaboration and strong communication",
+                        "Problem-solving and attention to detail",
+                        "Adaptability to new tools and technologies",
+                        "Proactive learning and commitment to quality"
+                    ]
+                }
+            ]
+        },
+        "education": {
+            "short": "EDUCATION",
+            "title": "Education & Training",
+            "intro": "Computer science / academic archive",
+            "records": [
+                {
+                    "title": "MASTER'S STUDIES — COMPUTER SCIENCE",
+                    "body": "University of Łódź | 2025 – Present"
+                },
+                {
+                    "title": "BACHELOR'S DEGREE — COMPUTER SCIENCE",
+                    "body": "University of Łódź | 2021 – 2025"
+                },
+                {
+                    "title": "CERTIFICATE",
+                    "body": "PCEP-30-02 – Certified Entry-Level Python Programmer"
+                },
+                {
+                    "title": "LANGUAGES",
+                    "bullets": [
+                        "Polish — Native",
+                        "English — B2"
+                    ]
+                }
+            ]
+        },
+        "contact": {
+            "short": "CONTACT",
+            "title": "Contact",
+            "intro": "Professional contact channels",
+            "records": [
+                {
+                    "title": "CONTACT LINKS",
+                    "links": [
+                        [
+                            "LinkedIn",
+                            "https://www.linkedin.com/in/damian-sk%C3%B3rka-108079230/",
+                            "LinkedIn profile"
+                        ],
+                        [
+                            "Email",
+                            "mailto:damian.skorka.dev@gmail.com",
+                            "damian.skorka.dev@gmail.com"
+                        ],
+                        [
+                            "GitHub",
+                            "https://github.com/H0l1ow",
+                            "github.com/H0l1ow"
+                        ]
+                    ]
+                }
+            ]
+        }
+    }
+}
